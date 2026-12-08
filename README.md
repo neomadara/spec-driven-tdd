@@ -1,24 +1,16 @@
-# Agent Skills (`neomadara/agent-skills`)
+# Spec-Driven TDD Skill (`neomadara/spec-driven-tdd`)
 
-Colección de **Agent Skills** reutilizables compatibles con **Antigravity / Gemini** y **Claude Code** (formato estándar abierto `SKILL.md`).
-
----
-
-## Skills Disponibles
-
-| Skill | Descripción | Ruta |
-| :--- | :--- | :--- |
-| **`spec-driven-tdd`** | Flujo completo de **Spec-Driven Development + TDD estricto** con carpetas numeradas `specs/NNN-*/SPEC.md`, índice maestro `specs/README.md` y guía `AGENTS.md`. | [skills/spec-driven-tdd/SKILL.md](./skills/spec-driven-tdd/SKILL.md) |
+Agent Skill reutilizable de **Spec-Driven Development + TDD estricto**, compatible con **Antigravity / Gemini** y **Claude Code** (formato estándar abierto `SKILL.md`).
 
 ---
 
 ## Instalación Rápida (macOS / Linux)
 
-Clona este repositorio y ejecuta el instalador para enlazar los skills en **Antigravity/Gemini**, **Claude Code** y `~/.agents/skills`:
+Clona este repositorio y ejecuta el instalador para enlazar el skill en **Antigravity/Gemini**, **Claude Code** y `~/.agents/skills`:
 
 ```bash
-git clone https://github.com/neomadara/agent-skills.git
-cd agent-skills
+git clone https://github.com/neomadara/spec-driven-tdd.git
+cd spec-driven-tdd
 ./install.sh
 ```
 
